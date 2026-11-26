@@ -9,4 +9,9 @@
   - search：搜索算法
   - sort：排序算法</br>
 
+- Python
+  - leetcode：题库
+  - search：搜索算法
+  - sort：排序算法</br>
+  
 未完待续...
